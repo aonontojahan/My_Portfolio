@@ -58,9 +58,9 @@ export interface Education {
 
 export const profile = {
   name: "Aononto Jahan",
-  title: "Software Engineer & SDET",
+  title: "A Software Developer & QA Engineer",
   tagline:
-    "Computer Science & Engineering graduate crafting impactful digital solutions with clean code, robust architecture, and a quality-first mindset.",
+    "Computer Science & Engineering graduate and Software Developer focused on building impactful digital solutions through clean code, scalable architecture, and quality-driven engineering. Experienced in software development and test automation, with a strong focus on building reliable applications, automating testing workflows, solving complex problems, and delivering high-quality user experiences.",
   location: "Dhaka, Bangladesh",
   email: "aonontojahan@gmail.com",
   whatsapp: "+8801723740704",

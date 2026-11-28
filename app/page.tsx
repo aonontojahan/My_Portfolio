@@ -48,16 +48,9 @@ export default function HomePage() {
           className="pointer-events-none absolute bottom-0 right-0 h-[300px] w-[400px] rounded-full bg-[#2ee89e]/8 blur-[100px]"
         />
 
-        <div className="container-page relative grid min-h-[440px] items-center gap-6 pb-16 pt-14 sm:min-h-[480px] lg:grid-cols-[1.15fr_0.85fr] lg:gap-6 lg:pb-20 lg:pt-16">
+        <div className="container-page relative grid min-h-[440px] items-center gap-6 pb-16 pt-14 sm:min-h-[480px] lg:grid-cols-[1.3fr_0.7fr] lg:gap-6 lg:pb-20 lg:pt-16">
           {/* ── Left: Hero text + buttons ── */}
-          <div className="relative z-10">
-            <Reveal>
-              <p className="inline-flex items-center gap-2 rounded-full border border-[#2ee89e]/30 bg-[#2ee89e]/10 px-4 py-1.5 text-sm font-medium text-[#2ee89e]">
-                <span className="h-2 w-2 rounded-full bg-[#2ee89e] shadow-[0_0_8px_#2ee89e]" />
-                Available for opportunities
-              </p>
-            </Reveal>
-
+          <div className="relative z-10 lg:pl-12">
             <Reveal delay={0.05}>
               <h1 className="mt-6 font-heading text-[1.6rem] font-bold leading-[1.2] text-white sm:text-3xl lg:text-4xl">
                 Hi, I&apos;m{" "}
@@ -67,12 +60,12 @@ export default function HomePage() {
 
             <Reveal delay={0.08}>
               <p className="mt-1 font-heading text-2xl font-bold leading-tight text-[#2ee89e] sm:text-3xl lg:text-[2.25rem]">
-                a {profile.title}
+                {profile.title}
               </p>
             </Reveal>
 
             <Reveal delay={0.12}>
-              <p className="mt-5 max-w-lg text-base leading-relaxed text-white/80 sm:text-[17px]">
+              <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-[17px]">
                 {profile.tagline}
               </p>
             </Reveal>
@@ -100,9 +93,9 @@ export default function HomePage() {
           {/* ── Right: Portrait with decorative frame ── */}
           <Reveal
             delay={0.08}
-            className="relative flex items-end justify-center self-end lg:justify-end"
+            className="relative flex items-end justify-center self-end"
           >
-            <div className="relative w-[280px] sm:w-[320px] lg:w-[400px]">
+            <div className="relative w-[280px] sm:w-[320px] lg:w-[480px]">
               {/* Decorative ring behind the portrait */}
               <div
                 aria-hidden="true"
@@ -126,7 +119,7 @@ export default function HomePage() {
                 width={800}
                 height={800}
                 priority
-                className="relative z-10 mx-auto block h-auto w-full select-none object-contain drop-shadow-[0_12px_35px_rgba(0,0,0,0.5)]"
+                className="relative z-10 mx-auto block h-auto w-full select-none object-cover drop-shadow-[0_12px_35px_rgba(0,0,0,0.5)]"
               />
 
               {/* Bottom gradient fade into the section */}
