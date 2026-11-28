@@ -10,12 +10,7 @@ export default function HomePage() {
     <>
       {/* Hero */}
       <section className="relative overflow-hidden">
-        <div
-          aria-hidden="true"
-          className="pointer-events-none absolute inset-0 -z-10"
-        >
-          <div className="absolute left-1/2 top-0 h-[420px] w-[820px] -translate-x-1/2 rounded-full bg-accent/10 blur-[120px]" />
-        </div>
+        <div aria-hidden="true" className="mesh-bg" />
         <div className="container-page flex min-h-[80vh] flex-col justify-center py-20">
           <Reveal>
             <p className="inline-flex items-center gap-2 rounded-full border border-border bg-surface px-4 py-1.5 text-xs text-muted">
@@ -26,7 +21,7 @@ export default function HomePage() {
           <Reveal delay={0.05}>
             <h1 className="mt-6 max-w-3xl font-heading text-4xl font-bold leading-tight tracking-tight text-fg sm:text-6xl">
               Hi, I&apos;m{" "}
-              <span className="text-accent">{profile.name}</span>
+              <span className="text-gradient">{profile.name}</span>
             </h1>
           </Reveal>
           <Reveal delay={0.1}>
@@ -66,7 +61,7 @@ export default function HomePage() {
           {profile.highlights.map((h, i) => (
             <Reveal key={h} delay={i * 0.08}>
               <div className="flex items-center justify-center gap-3 py-6 sm:py-8">
-                <span className="h-2 w-2 rounded-full bg-accent" />
+                <span className="h-2 w-2 rounded-full bg-gradient-to-br from-accent to-accent-2" />
                 <span className="font-heading text-sm font-medium text-fg sm:text-base">
                   {h}
                 </span>
@@ -105,12 +100,7 @@ export default function HomePage() {
         <div className="container-page">
           <Reveal>
             <div className="relative overflow-hidden rounded-3xl border border-border bg-surface px-6 py-14 text-center sm:px-12">
-              <div
-                aria-hidden="true"
-                className="pointer-events-none absolute inset-0 -z-10"
-              >
-                <div className="absolute left-1/2 top-1/2 h-72 w-[600px] -translate-x-1/2 -translate-y-1/2 rounded-full bg-accent/10 blur-[100px]" />
-              </div>
+              <div aria-hidden="true" className="mesh-bg" />
               <h2 className="mx-auto max-w-2xl font-heading text-3xl font-bold tracking-tight text-fg sm:text-4xl">
                 Let&apos;s build something impactful together
               </h2>

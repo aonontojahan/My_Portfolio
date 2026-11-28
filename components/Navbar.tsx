@@ -36,7 +36,7 @@ export default function Navbar() {
           href="/"
           className="font-heading text-lg font-semibold tracking-tight text-fg"
         >
-          AJ<span className="text-accent">.</span>
+          AJ<span className="text-gradient">.</span>
         </Link>
 
         <ul className="hidden items-center gap-1 md:flex">
@@ -49,9 +49,9 @@ export default function Navbar() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className={`rounded-full px-4 py-2 text-sm transition-colors ${
+                  className={`rounded-full px-4 py-2 text-sm transition-all ${
                     active
-                      ? "text-accent"
+                      ? "bg-accent-soft font-medium text-accent"
                       : "text-muted hover:text-fg"
                   }`}
                 >

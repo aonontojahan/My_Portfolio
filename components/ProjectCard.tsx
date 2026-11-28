@@ -24,7 +24,7 @@ export default function ProjectCard({
           className="card card-hover group flex h-full w-full flex-col text-left"
         >
           <div className="flex items-start justify-between">
-            <span className="font-heading text-xs font-medium uppercase tracking-widest text-accent">
+            <span className="text-gradient font-heading text-xs font-semibold uppercase tracking-widest">
               Project
             </span>
             <ArrowUpRight className="h-5 w-5 text-muted transition-colors group-hover:text-accent" />

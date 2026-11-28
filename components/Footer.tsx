@@ -6,7 +6,11 @@ export default function Footer() {
   const year = new Date().getFullYear();
 
   return (
-    <footer className="border-t border-border bg-surface/40">
+    <footer className="relative border-t border-border bg-surface/40">
+      <div
+        aria-hidden="true"
+        className="absolute inset-x-0 top-0 h-px bg-gradient-to-r from-transparent via-accent/60 to-transparent"
+      />
       <div className="container-page py-12">
         <div className="flex flex-col gap-10 md:flex-row md:justify-between">
           <div className="max-w-sm">
@@ -14,8 +18,8 @@ export default function Footer() {
               href="/"
               className="font-heading text-xl font-semibold text-fg"
             >
-              {profile.name.replace(" ", " ")}
-              <span className="text-accent">.</span>
+              {profile.name}
+              <span className="text-gradient">.</span>
             </Link>
             <p className="mt-3 text-sm leading-relaxed text-muted">
               {profile.title} based in {profile.location}. Building accessible,

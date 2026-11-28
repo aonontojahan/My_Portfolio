@@ -12,6 +12,7 @@ import SectionHeading from "@/components/SectionHeading";
 import ContactLink from "@/components/ContactLink";
 import Reveal from "@/components/Reveal";
 import { profile, socials } from "@/data/content";
+import { iconGradAt } from "@/data/palette";
 
 export const metadata: Metadata = {
   title: "Contact",
@@ -43,6 +44,7 @@ export default function ContactPage() {
               label="Email"
               value={profile.email}
               href={`mailto:${profile.email}`}
+              index={0}
             />
           </Reveal>
           <Reveal delay={0.08}>
@@ -52,6 +54,7 @@ export default function ContactPage() {
               value={profile.whatsapp}
               href={profile.whatsappLink}
               external
+              index={1}
             />
           </Reveal>
           <Reveal delay={0.16}>
@@ -61,6 +64,7 @@ export default function ContactPage() {
               value={profile.location}
               href="https://maps.google.com/?q=Dhaka,Bangladesh"
               external
+              index={2}
             />
           </Reveal>
         </div>
@@ -93,7 +97,11 @@ export default function ContactPage() {
                     rel="noopener noreferrer"
                     className="card card-hover flex items-center gap-3"
                   >
-                    <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg bg-accent-soft text-accent">
+                    <span
+                      className={`inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-lg ${iconGradAt(
+                        i,
+                      )}`}
+                    >
                       <IconCmp className="h-5 w-5" />
                     </span>
                     <span className="min-w-0">

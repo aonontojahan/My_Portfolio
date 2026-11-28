@@ -21,7 +21,7 @@ export default function SectionHeading({
       }
     >
       {eyebrow && (
-        <p className="mb-3 font-heading text-sm font-medium uppercase tracking-widest text-accent">
+        <p className="text-gradient mb-3 font-heading text-sm font-semibold uppercase tracking-widest">
           {eyebrow}
         </p>
       )}

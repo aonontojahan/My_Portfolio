@@ -11,8 +11,8 @@ export default function ExperienceItem({
   return (
     <Reveal delay={index * 0.08}>
       <div className="relative border-l border-border pl-6 sm:pl-8">
-        <span className="absolute -left-[7px] top-1.5 h-3.5 w-3.5 rounded-full border-2 border-bg bg-accent" />
-        <p className="font-heading text-xs font-medium uppercase tracking-widest text-accent">
+        <span className="absolute -left-[7px] top-1.5 h-3.5 w-3.5 rounded-full bg-gradient-to-br from-accent to-accent-2 ring-2 ring-bg" />
+        <p className="text-gradient font-heading text-xs font-semibold uppercase tracking-widest">
           {item.period}
         </p>
         <h3 className="mt-1 font-heading text-lg font-semibold text-fg">
