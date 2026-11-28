@@ -66,6 +66,7 @@ export const profile = {
   whatsapp: "+8801723740704",
   whatsappLink: "https://wa.me/8801723740704",
   cv: "/Aonont Jahan CV.pdf",
+  photo: "/assets/aonontojahan.png",
   summary: [
     "Computer Science and Engineering graduate from IUBAT specializing in Software Engineering and SDET, with hands-on experience in web development and test automation.",
     "Skilled in JavaScript, TypeScript, React, Python, FastAPI, and PostgreSQL, along with Playwright, Postman, Mocha, and Chai for functional, integration, regression, and API testing.",
@@ -305,5 +306,6 @@ export const navLinks = [
   { label: "Projects", href: "/projects" },
   { label: "Expertise", href: "/expertise" },
   { label: "Services", href: "/services" },
+  { label: "Blogs", href: "/blogs" },
   { label: "Contact", href: "/contact" },
 ];

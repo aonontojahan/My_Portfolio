@@ -72,7 +72,7 @@ export default function AboutPage() {
       </section>
 
       {/* Experience */}
-      <section className="section border-t border-border bg-surface/30">
+      <section id="experience" className="section border-t border-border bg-surface/30">
         <div className="container-page">
           <SectionHeading
             eyebrow="Experience"

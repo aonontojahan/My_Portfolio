@@ -4,8 +4,15 @@ import { useEffect, useState } from "react";
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { Menu, X } from "lucide-react";
-import { navLinks, profile } from "@/data/content";
-import ThemeToggle from "@/components/ThemeToggle";
+
+const primaryLinks = [
+  { label: "Home", href: "/" },
+  { label: "About", href: "/about" },
+  { label: "Services", href: "/services" },
+  { label: "Projects", href: "/projects" },
+  { label: "Expertise", href: "/expertise" },
+  { label: "Blogs", href: "/blogs" },
+];
 
 export default function Navbar() {
   const pathname = usePathname();
@@ -25,51 +32,61 @@ export default function Navbar() {
 
   return (
     <header
-      className={`sticky top-0 z-50 transition-all duration-300 ${
-        scrolled
-          ? "border-b border-border bg-bg/80 backdrop-blur-md"
-          : "border-b border-transparent bg-transparent"
+      className={`sticky top-0 z-50 border-b bg-white transition-shadow duration-300 ${
+        scrolled ? "border-gray-200 shadow-sm" : "border-gray-100"
       }`}
     >
-      <nav className="container-page flex h-16 items-center justify-between sm:h-20">
-        <Link
-          href="/"
-          className="font-heading text-lg font-semibold tracking-tight text-fg"
-        >
-          AJ<span className="text-gradient">.</span>
+      <nav className="container-page flex h-[76px] items-center justify-between gap-6">
+        {/* Logo */}
+        <Link href="/" className="shrink-0 flex items-center gap-2">
+          <span className="flex items-end gap-[3px]">
+            <span className="flex h-10 w-9 items-center justify-center rounded bg-[#1e293b] font-heading text-lg font-bold text-white">
+              A
+            </span>
+            <span className="flex h-11 w-9 items-center justify-center rounded bg-[#0f172a] font-heading text-lg font-bold text-[#2ee89e]">
+              J
+            </span>
+          </span>
         </Link>
 
-        <ul className="hidden items-center gap-1 md:flex">
-          {navLinks.map((link) => {
-            const active =
-              link.href === "/"
-                ? pathname === "/"
-                : pathname.startsWith(link.href);
-            return (
-              <li key={link.href}>
-                <Link
-                  href={link.href}
-                  className={`rounded-full px-4 py-2 text-sm transition-all ${
-                    active
-                      ? "bg-accent-soft font-medium text-accent"
-                      : "text-muted hover:text-fg"
-                  }`}
-                >
-                  {link.label}
-                </Link>
-              </li>
-            );
-          })}
-        </ul>
+        {/* Desktop nav links */}
+        <div className="flex items-center gap-3 lg:gap-5">
+          <ul className="hidden items-center gap-1 lg:flex">
+            {primaryLinks.map((link) => {
+              const active =
+                link.href === "/"
+                  ? pathname === "/"
+                  : pathname.startsWith(link.href);
+              return (
+                <li key={link.href}>
+                  <Link
+                    href={link.href}
+                    className={`px-4 py-2 text-[17px] transition-colors ${
+                      active
+                        ? "font-semibold text-[#2ee89e]"
+                        : "font-medium text-gray-600 hover:text-[#2ee89e]"
+                    }`}
+                  >
+                    {link.label}
+                  </Link>
+                </li>
+              );
+            })}
+          </ul>
 
-        <div className="flex items-center gap-2">
-          <ThemeToggle />
+          <Link
+            href="/contact"
+            className="hidden rounded-full border-2 border-[#2ee89e] px-7 py-2.5 text-[16px] font-semibold text-[#2ee89e] transition-all hover:bg-[#2ee89e] hover:text-white sm:inline-flex"
+          >
+            Contact Me
+          </Link>
+
           <button
             type="button"
             aria-label={open ? "Close menu" : "Open menu"}
             aria-expanded={open}
             onClick={() => setOpen((v) => !v)}
-            className="inline-flex h-10 w-10 items-center justify-center rounded-full border border-border bg-surface text-fg md:hidden"
+            className="inline-flex h-10 w-10 items-center justify-center rounded-lg border border-gray-200 text-gray-700 lg:hidden"
           >
             {open ? <X className="h-5 w-5" /> : <Menu className="h-5 w-5" />}
           </button>
@@ -78,12 +95,12 @@ export default function Navbar() {
 
       {/* Mobile menu */}
       <div
-        className={`overflow-hidden border-border bg-bg/95 backdrop-blur-md transition-all duration-300 md:hidden ${
-          open ? "max-h-96 border-b" : "max-h-0"
+        className={`overflow-hidden border-gray-100 bg-white transition-all duration-300 lg:hidden ${
+          open ? "max-h-[32rem] border-b" : "max-h-0"
         }`}
       >
         <ul className="container-page flex flex-col gap-1 py-4">
-          {navLinks.map((link) => {
+          {primaryLinks.map((link) => {
             const active =
               link.href === "/"
                 ? pathname === "/"
@@ -92,10 +109,10 @@ export default function Navbar() {
               <li key={link.href}>
                 <Link
                   href={link.href}
-                  className={`block rounded-lg px-4 py-3 text-base transition-colors ${
+                  className={`block rounded-lg px-4 py-2.5 text-lg transition-colors ${
                     active
-                      ? "bg-accent-soft text-accent"
-                      : "text-muted hover:bg-surface hover:text-fg"
+                      ? "font-semibold text-[#2ee89e]"
+                      : "font-medium text-gray-600 hover:text-[#2ee89e]"
                   }`}
                 >
                   {link.label}
@@ -103,7 +120,14 @@ export default function Navbar() {
               </li>
             );
           })}
-          <li className="mt-2 px-4 text-sm text-muted">{profile.email}</li>
+          <li className="mt-2 px-1">
+            <Link
+              href="/contact"
+              className="flex w-full items-center justify-center rounded-full border-2 border-[#2ee89e] px-6 py-2.5 text-base font-semibold text-[#2ee89e]"
+            >
+              Contact Me
+            </Link>
+          </li>
         </ul>
       </div>
     </header>
