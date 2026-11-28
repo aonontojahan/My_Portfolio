@@ -11,13 +11,6 @@ import SectionHeading from "@/components/SectionHeading";
 import ProjectCard from "@/components/ProjectCard";
 import { profile, projects } from "@/data/content";
 
-/* ── Stats ── */
-const stats = [
-  { value: "130+", label: "AUTOMATED", sub: "ASSERTIONS" },
-  { value: "3", label: "PRODUCTION", sub: "SYSTEMS" },
-  { value: "2+", label: "YEARS OF", sub: "EXPERIENCE" },
-];
-
 /* ── Approach bullets ── */
 const approach = [
   {
@@ -48,7 +41,7 @@ export default function HomePage() {
           className="pointer-events-none absolute bottom-0 right-0 h-[300px] w-[400px] rounded-full bg-[#2ee89e]/8 blur-[100px]"
         />
 
-        <div className="container-page relative grid min-h-[440px] items-center gap-6 pb-16 pt-14 sm:min-h-[480px] lg:grid-cols-[1.3fr_0.7fr] lg:gap-6 lg:pb-20 lg:pt-16">
+        <div className="container-page relative grid min-h-[380px] items-center gap-6 pb-12 pt-10 sm:min-h-[420px] lg:grid-cols-[1.3fr_0.7fr] lg:gap-6 lg:pb-16 lg:pt-12">
           {/* ── Left: Hero text + buttons ── */}
           <div className="relative z-10 lg:pl-12">
             <Reveal delay={0.05}>
@@ -133,33 +126,9 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════
-          STATS STRIP
+          TRANSITION DIVIDER — White bar like navbar
           ═══════════════════════════════════════ */}
-      <section className="py-12 sm:py-14">
-        <div className="container-page">
-          <Reveal>
-            <div className="rounded-sm border-2 border-gray-200 bg-white px-6 py-8 sm:px-10 sm:py-10">
-              <div className="grid grid-cols-1 gap-8 sm:grid-cols-3 sm:divide-x sm:divide-gray-200">
-                {stats.map((s) => (
-                  <div
-                    key={s.sub}
-                    className="flex items-center justify-center gap-4"
-                  >
-                    <span className="font-heading text-4xl font-semibold text-gray-900 sm:text-5xl">
-                      {s.value}
-                    </span>
-                    <span className="text-xs font-semibold uppercase leading-tight tracking-widest text-gray-500">
-                      {s.label}
-                      <br />
-                      {s.sub}
-                    </span>
-                  </div>
-                ))}
-              </div>
-            </div>
-          </Reveal>
-        </div>
-      </section>
+      <div className="h-[76px] bg-white border-b border-gray-200" />
 
       {/* ═══════════════════════════════════════
           SMARTER APPROACH
