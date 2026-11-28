@@ -37,7 +37,7 @@ export default function Navbar() {
       }`}
     >
       <nav className="container-page flex h-[76px] items-center justify-between gap-6">
-        {/* Logo */}
+        {/* Left: Logo */}
         <Link href="/" className="shrink-0 flex items-center gap-2">
           <span className="flex items-end gap-[3px]">
             <span className="flex h-10 w-9 items-center justify-center rounded bg-[#1e293b] font-heading text-lg font-bold text-white">
@@ -49,8 +49,8 @@ export default function Navbar() {
           </span>
         </Link>
 
-        {/* Desktop nav links */}
-        <div className="flex items-center gap-3 lg:gap-5">
+        {/* Center: Nav links */}
+        <div className="flex-1 flex justify-center lg:justify-center">
           <ul className="hidden items-center gap-1 lg:flex">
             {primaryLinks.map((link) => {
               const active =
@@ -73,7 +73,10 @@ export default function Navbar() {
               );
             })}
           </ul>
+        </div>
 
+        {/* Right: Contact button + Mobile menu */}
+        <div className="flex items-center gap-3 shrink-0">
           <Link
             href="/contact"
             className="hidden rounded-full border-2 border-[#2ee89e] px-7 py-2.5 text-[16px] font-semibold text-[#2ee89e] transition-all hover:bg-[#2ee89e] hover:text-white sm:inline-flex"
