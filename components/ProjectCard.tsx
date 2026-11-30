@@ -1,7 +1,7 @@
 "use client";
 
 import { useState } from "react";
-import { ArrowUpRight, Github } from "lucide-react";
+import { Check, Github } from "lucide-react";
 import type { Project } from "@/data/content";
 import Modal from "@/components/Modal";
 import Reveal from "@/components/Reveal";
@@ -17,35 +17,54 @@ export default function ProjectCard({
 
   return (
     <>
-      <Reveal delay={index * 0.08}>
-        <button
-          type="button"
-          onClick={() => setOpen(true)}
-          className="card card-hover group flex h-full w-full flex-col text-left"
-        >
-          <div className="flex items-start justify-between">
-            <span className="text-gradient font-heading text-xs font-semibold uppercase tracking-widest">
-              Project
-            </span>
-            <ArrowUpRight className="h-5 w-5 text-muted transition-colors group-hover:text-accent" />
-          </div>
-          <h3 className="mt-4 font-heading text-lg font-semibold text-fg">
+      <Reveal delay={index * 0.08} className="h-full">
+        <div className="group relative flex h-full flex-col rounded-2xl border border-[#e2e8f0] bg-white p-6 shadow-sm transition-all duration-300 hover:-translate-y-1.5 hover:shadow-[0_20px_45px_-24px_rgba(16,185,129,0.45)]">
+          {/* Title */}
+          <h3 className="min-h-[4rem] font-heading text-xl font-bold leading-snug text-fg">
             {project.name}
           </h3>
-          <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
-            {project.summary}
-          </p>
-          <div className="mt-5 flex flex-wrap gap-2">
-            {project.tech.slice(0, 4).map((t) => (
-              <span key={t} className="chip">
-                {t}
+
+          {/* What I Do */}
+          <div className="mt-4 min-h-[7rem]">
+            <div className="flex items-center gap-1.5">
+              <Check className="h-4 w-4 text-[#2ee89e]" />
+              <h4 className="font-heading text-sm font-bold text-fg">What I Do:</h4>
+            </div>
+            <p className="mt-1.5 text-sm leading-relaxed text-muted">
+              {project.summary}
+            </p>
+          </div>
+
+          {/* Tech stack */}
+          <div className="mt-4 flex items-center gap-1.5">
+            <Check className="h-4 w-4 text-[#2ee89e]" />
+            <h4 className="font-heading text-sm font-bold text-fg">Tech stack:</h4>
+          </div>
+          <div className="mt-2 flex flex-wrap gap-2">
+            {project.tech.map((item) => (
+              <span
+                key={item}
+                className="inline-flex items-center rounded-full border border-gray-200 bg-white px-3 py-1 text-xs font-medium text-black transition-colors duration-300 hover:bg-gray-100"
+              >
+                {item}
               </span>
             ))}
-            {project.tech.length > 4 && (
-              <span className="chip">+{project.tech.length - 4}</span>
-            )}
           </div>
-        </button>
+
+          {/* Spacer so the CTA button sits at the same spot on every card */}
+          <div className="flex-1" />
+
+          {/* CTA */}
+          <div className="mt-6 flex items-center justify-center">
+            <button
+              type="button"
+              onClick={() => setOpen(true)}
+              className="inline-flex items-center justify-center rounded-lg bg-[#2ee89e] px-5 py-2.5 text-sm font-semibold text-[#06121a] shadow-sm transition-all hover:brightness-105"
+            >
+              View Project
+            </button>
+          </div>
+        </div>
       </Reveal>
 
       <Modal
