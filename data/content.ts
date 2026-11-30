@@ -75,7 +75,7 @@ export const profile = {
   email: "aonontojahan@gmail.com",
   whatsapp: "+8801723740704",
   whatsappLink: "https://wa.me/8801723740704",
-  cv: "/Aonont Jahan CV.pdf",
+  cv: "/assets/Aononto Jahan's CV.pdf",
   photo: "/assets/aonontojahan.png",
   summary: [
     "Computer Science and Engineering graduate from IUBAT specializing in Software Engineering and SDET, with hands-on experience in web development and test automation.",
