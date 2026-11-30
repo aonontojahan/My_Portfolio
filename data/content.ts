@@ -37,9 +37,19 @@ export interface SkillGroup {
 }
 
 export interface Service {
+  tag: string;
   title: string;
-  description: string;
   icon: IconName;
+  /** "What I Do" — short description of the service */
+  description: string;
+  /** "What is included" checklist */
+  includes: string[];
+  /** e.g. "$150" */
+  price?: string;
+  /** "Best for" — who benefits */
+  bestFor?: string;
+  /** CTA button label */
+  cta: string;
 }
 
 export interface Social {
@@ -233,34 +243,130 @@ export const skillGroups: SkillGroup[] = [
 
 export const services: Service[] = [
   {
+    tag: "SVC-01",
     title: "Frontend Development",
-    description:
-      "Modern, responsive portfolio websites with clean UI, smooth animations, and optimized performance.",
     icon: "layout",
+    description:
+      "Build modern, responsive, and accessible web interfaces with clean UI, smooth animations, and optimized performance.",
+    includes: [
+      "Responsive layout & design",
+      "Component-based architecture",
+      "Smooth animations & interactions",
+      "Cross-browser compatibility",
+      "Performance optimization",
+      "Accessibility best practices",
+      "SEO-friendly markup",
+      "Deployment & handoff",
+    ],
+    price: "$150",
+    bestFor:
+      "Portfolio websites, landing pages, SaaS dashboards, and marketing sites.",
+    cta: "Build My Frontend",
   },
   {
+    tag: "SVC-02",
     title: "FastAPI Backend Development",
-    description:
-      "Scalable, secure backend systems with REST APIs, authentication, and database integration.",
     icon: "server",
+    description:
+      "Design scalable, secure backend systems with REST APIs, authentication, and database integration.",
+    includes: [
+      "REST API design",
+      "Authentication & JWT",
+      "Database schema design",
+      "SQLAlchemy models",
+      "Input validation with Pydantic",
+      "Database migrations (Alembic)",
+      "Error handling & logging",
+      "API documentation",
+    ],
+    price: "$200",
+    bestFor:
+      "Startups & teams needing a reliable API to power their apps.",
+    cta: "Build My API",
   },
   {
+    tag: "SVC-03",
     title: "Full Stack Web Applications",
-    description:
-      "Complete web apps combining frontend design with powerful backend systems.",
     icon: "layers",
-  },
-  {
-    title: "Technical Consulting",
     description:
-      "Architecture, tech stack selection, and scalability advice to ship the right product.",
-    icon: "briefcase",
+      "Deliver complete web apps combining a polished frontend with a powerful backend and database.",
+    includes: [
+      "Frontend & backend integration",
+      "React / Next.js frontend",
+      "FastAPI + PostgreSQL backend",
+      "User authentication",
+      "Role-based access control",
+      "Database design & queries",
+      "Responsive UI",
+      "Deployment & testing",
+    ],
+    price: "$400",
+    bestFor:
+      "Businesses and founders who need a complete, production-ready web app.",
+    cta: "Build My App",
   },
   {
+    tag: "SVC-06",
+    title: "Test Automation",
+    icon: "flask",
+    description:
+      "Automate API and end-to-end testing to reduce repetitive work, improve efficiency, and ensure consistent quality.",
+    includes: [
+      "Test strategy & planning",
+      "API test automation",
+      "End-to-end test automation",
+      "Playwright / Postman suites",
+      "CI integration",
+      "Regression coverage",
+      "Test reporting",
+      "Bug documentation",
+    ],
+    price: "$150",
+    bestFor:
+      "Teams seeking reliable, automated quality gates for every release.",
+    cta: "Automate My Tests",
+  },
+  {
+    tag: "SVC-05",
     title: "Social Media Creation & Management",
-    description:
-      "Engaging content, brand presence, and audience growth across platforms.",
     icon: "sparkles",
+    description:
+      "Grow your brand presence with engaging content and consistent social media management.",
+    includes: [
+      "Content strategy",
+      "Post design & scheduling",
+      "Audience growth",
+      "Engagement & community",
+      "Analytics & reporting",
+      "Platform optimization",
+      "Brand consistency",
+      "Trend research",
+    ],
+    price: "$80",
+    bestFor:
+      "Brands and creators who want a consistent, engaging social presence.",
+    cta: "Grow My Brand",
+  },
+  {
+    tag: "SVC-04",
+    title: "Technical Consulting",
+    icon: "briefcase",
+    description:
+      "Get expert guidance on architecture, tech stack, and scalability so you ship the right product.",
+    includes: [
+      "Architecture review",
+      "Tech stack recommendations",
+      "Scalability planning",
+      "Code review",
+      "Performance audit",
+      "Security considerations",
+      "Roadmap planning",
+      "Implementation guidance",
+    ],
+    price: "$100",
+    bestFor:
+      "Teams validating an idea or planning a new system before building.",
+    cta: "Book a Session",
   },
 ];
 
