@@ -71,7 +71,7 @@ export const profile = {
   title: "A Software Developer & QA Engineer",
   tagline:
     "Computer Science & Engineering graduate and Software Developer focused on building impactful digital solutions through clean code, scalable architecture, and quality-driven engineering. Experienced in software development and test automation, with a strong focus on building reliable applications, automating testing workflows, solving complex problems, and delivering high-quality user experiences.",
-  location: "Dhaka, Bangladesh",
+  location: "Uttara, Dhaka, Bangladesh",
   email: "aonontojahan@gmail.com",
   whatsapp: "+8801723740704",
   whatsappLink: "https://wa.me/8801723740704",
