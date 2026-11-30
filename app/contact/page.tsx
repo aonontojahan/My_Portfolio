@@ -55,56 +55,57 @@ export default function ContactPage() {
         <div className="flex flex-col lg:flex-row gap-12 bg-[#10b981]/5 rounded-3xl shadow-lg overflow-hidden border border-[#10b981]/10">
 
           {/* Left Column - Contact Info */}
-          <div className="lg:w-1/3 bg-[#0f766e] text-[#ffffff] p-8 lg:p-12 relative">
+          <div className="lg:w-1/3 bg-[#0f766e] text-[#ffffff] p-8 lg:p-12 relative flex flex-col justify-center">
             <Reveal delay={0.05}>
-              <h2 className="font-heading text-2xl font-bold text-white mb-8">
+              <h2 className="font-heading text-2xl font-bold text-white mb-10 text-center">
                 Contact
               </h2>
 
               {/* Contact Details */}
-              <div className="space-y-6 mb-10">
-                <div className="flex items-center gap-4">
-                  <Mail className="h-5 w-5 text-[#10b981]" />
-                  <span className="text-white/90">{profile.email}</span>
-                </div>
-                <div className="flex items-center gap-4">
-                  <Phone className="h-5 w-5 text-[#10b981]" />
-                  <span className="text-white/90">+8801723740704</span>
-                </div>
-                <div className="flex items-center gap-4">
-                  <MapPin className="h-5 w-5 text-[#10b981]" />
-                  <span className="text-white/90">Uttara, Dhaka, Bangladesh</span>
+              <div className="space-y-6 mb-10 flex flex-col items-center">
+                <a
+                  href={`mailto:${profile.email}`}
+                  className="flex items-center gap-4 text-white/90 transition-colors hover:text-[#10b981]"
+                >
+                  <Mail className="h-5 w-5 shrink-0 text-[#10b981]" />
+                  <span>{profile.email}</span>
+                </a>
+                <a
+                  href={profile.whatsappLink}
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="flex items-center gap-4 text-white/90 transition-colors hover:text-[#10b981]"
+                >
+                  <Phone className="h-5 w-5 shrink-0 text-[#10b981]" />
+                  <span>+8801723740704</span>
+                </a>
+                <div className="flex items-center gap-4 text-white/90">
+                  <MapPin className="h-5 w-5 shrink-0 text-[#10b981]" />
+                  <span>Uttara, Dhaka, Bangladesh</span>
                 </div>
               </div>
 
               {/* Social Icons Row */}
-              <div className="flex gap-4 mb-12">
+              <div className="flex flex-wrap justify-center gap-4 mb-10">
                 {[
+                  { name: "GitHub", url: "https://github.com/aonontojahan", Icon: socialIcons.GitHub },
                   { name: "LinkedIn", url: "https://linkedin.com/in/aonontojahan", Icon: socialIcons.LinkedIn },
-                  { name: "X / Twitter", url: "https://x.com/aonontojahan", Icon: socialIcons.LinkedIn },
                   { name: "Instagram", url: "https://instagram.com/aonontojahan", Icon: socialIcons.Instagram },
                   { name: "Facebook", url: "https://facebook.com/aonontojahan", Icon: socialIcons.Facebook },
                   { name: "YouTube", url: "https://youtube.com/@aonontojahan", Icon: socialIcons.YouTube },
-                ].map((s, i) => (
+                ].map((s) => (
                   <a
                     key={s.name}
                     href={s.url}
                     target="_blank"
                     rel="noopener noreferrer"
+                    aria-label={s.name}
+                    title={`${s.name} (@aonontojahan)`}
                     className="h-10 w-10 rounded-full bg-[#064e44] flex items-center justify-center text-[#10b981] hover:bg-[#10b981] hover:text-[#0f766e] transition-all duration-300"
                   >
                     {s.Icon}
                   </a>
                 ))}
-              </div>
-
-              {/* Profile Image */}
-              <div className="flex items-center justify-center mb-6">
-                <img
-                  src={profile.photo}
-                  alt={profile.name}
-                  className="w-28 h-28 rounded-full object-cover border-4 border-[#10b981]"
-                />
               </div>
 
               <p className="text-white/80 italic text-center text-lg">
