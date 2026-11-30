@@ -48,8 +48,8 @@ export default function Navbar() {
           </span>
         </Link>
 
-        {/* Center: Nav links */}
-        <div className="flex-1 flex justify-center lg:justify-center">
+        {/* Right: Nav links + Contact button + Mobile menu */}
+        <div className="flex-1 flex justify-end lg:justify-end">
           <ul className="hidden items-center gap-1 lg:flex">
             {primaryLinks.map((link) => {
               const active =
@@ -72,13 +72,10 @@ export default function Navbar() {
               );
             })}
           </ul>
-        </div>
 
-        {/* Right: Contact button + Mobile menu */}
-        <div className="flex items-center gap-3 shrink-0">
           <Link
             href="/contact"
-            className="hidden rounded-full border-2 border-[#2ee89e] px-7 py-2.5 text-[16px] font-semibold text-[#2ee89e] transition-all hover:bg-[#2ee89e] hover:text-white sm:inline-flex"
+            className="ml-6 hidden rounded-full bg-black px-7 py-2.5 text-[16px] font-semibold text-white transition-colors duration-300 hover:bg-[#2ee89e] sm:inline-flex"
           >
             Contact Me
           </Link>

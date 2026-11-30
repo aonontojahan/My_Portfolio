@@ -37,10 +37,15 @@ export const metadata: Metadata = {
     "Dhaka",
   ],
   authors: [{ name: profile.name }],
+  icons: {
+    icon: [{ url: "/assets/browsertablogo.png", sizes: "any" }],
+    apple: [{ url: "/assets/browsertablogo.png", sizes: "any" }],
+  },
   openGraph: {
     title: `${profile.name} — ${profile.title}`,
     description: profile.tagline,
     type: "website",
+    images: [{ url: "/assets/aonontojahan.png" }],
   },
 };
 
