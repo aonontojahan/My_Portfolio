@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import Image from "next/image";
 import { ArrowRight } from "lucide-react";
 import Reveal from "@/components/Reveal";
@@ -130,11 +131,11 @@ export default function AboutPage() {
       </section>
 
       {/* Body — bio + What I Do + Approach + photo */}
-      <section className="pt-16 pb-16 sm:pt-24 sm:pb-16 bg-[#f8fafc]">
+      <section className="pt-10 pb-16 sm:pt-14 sm:pb-16 bg-[#f8fafc]">
         <div className="container-page">
           <div className="lg:grid lg:grid-cols-12 lg:gap-12">
             {/* Row 1: Bio text full width */}
-            <div className="lg:col-span-12 space-y-10">
+            <div className="lg:col-span-12 space-y-6">
               <Reveal>
                 <div className="space-y-5 text-muted leading-relaxed">
                   <p className="text-lg">
@@ -324,28 +325,28 @@ export default function AboutPage() {
         </div>
       </section>
 
-      {/* CTA — bright green rounded banner */}
-      <section className="pt-8 pb-16 sm:pt-12 sm:pb-16 bg-[#10b981] text-white">
+      {/* Bottom CTA */}
+      <section className="pb-16 sm:pb-20">
         <div className="container-page">
           <Reveal>
-            <div
-              className="mx-auto max-w-4xl rounded-3xl p-6 sm:p-8 text-center bg-[#10b981] text-white"
-            >
-              <p className="text-lg sm:text-xl leading-relaxed mb-8">
-                Whether you&apos;re looking to bring a new idea to life, build
-                a modern web application, improve an existing system, or ensure
-                your software performs reliably, I&apos;m here to help. I work
-                closely with clients to understand their goals, solve
-                technical challenges, and deliver practical software solutions
-                that improve efficiency, enhance user experience, and support
-                business growth.
+            <div className="rounded-3xl bg-[#1a3c40] px-6 py-14 text-center shadow-xl sm:px-12">
+              <h2 className="mx-auto font-heading text-3xl font-bold text-white sm:text-4xl whitespace-nowrap">
+                Let&apos;s build something impactful together
+              </h2>
+              <p className="mx-auto mt-4 max-w-xl text-white/75">
+                Have a project in mind or an engineering opportunity?
+                <br />
+                I&apos;d love to hear from you.
               </p>
-              <a
-                href="/contact"
-                className="inline-flex items-center justify-center gap-2 rounded-full bg-white text-[#10b981] px-8 py-3.5 text-base font-semibold shadow-lg hover:shadow-xl transition-all"
-              >
-                Let&apos;s Work Together
-              </a>
+              <div className="mt-8 flex flex-wrap justify-center gap-3">
+                <Link
+                  href="/contact"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#2ee89e] px-7 py-3.5 text-sm font-semibold text-gray-900 shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
+                >
+                  Get Started today
+                  <ArrowRight className="h-4 w-4" />
+                </Link>
+              </div>
             </div>
           </Reveal>
         </div>

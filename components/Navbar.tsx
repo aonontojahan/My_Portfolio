@@ -10,7 +10,6 @@ const primaryLinks = [
   { label: "About", href: "/about" },
   { label: "Services", href: "/services" },
   { label: "Projects", href: "/projects" },
-  { label: "Expertise", href: "/expertise" },
   { label: "Blogs", href: "/blogs" },
 ];
 

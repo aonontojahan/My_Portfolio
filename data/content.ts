@@ -410,7 +410,6 @@ export const navLinks = [
   { label: "Home", href: "/" },
   { label: "About", href: "/about" },
   { label: "Projects", href: "/projects" },
-  { label: "Expertise", href: "/expertise" },
   { label: "Services", href: "/services" },
   { label: "Blogs", href: "/blogs" },
   { label: "Contact", href: "/contact" },
