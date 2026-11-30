@@ -3,7 +3,6 @@ import Link from "next/link";
 import { ArrowRight } from "lucide-react";
 import SectionHeading from "@/components/SectionHeading";
 import Reveal from "@/components/Reveal";
-import { iconGradAt } from "@/data/palette";
 
 export const metadata: Metadata = {
   title: "Blogs",
@@ -16,9 +15,19 @@ interface Post {
   excerpt: string;
   tag: string;
   date: string;
+  body: string;
 }
 
-const posts: Post[] = [];
+const posts: Post[] = [
+  {
+    title: "My OIB-SIP Internship Experience at Oasis Infobyte",
+    excerpt:
+      "Learning software development is not only about understanding programming concepts; it is also about applying those concepts to practical problems. Building projects helps transform theoretical knowledge into working applications while developing problem-solving skills, attention to detail, and a better understanding of software design.",
+    body: "As a Computer Science and Engineering graduate, I am continuously looking for opportunities to strengthen my technical foundation and gain practical experience. I had the opportunity to participate in the Oasis Infobyte Summer Internship Program (OIB-SIP) in the Web Development and Designing track. As part of Level 2, I worked on four projects: a Calculator, a Tribute Page, a To-Do Web App, and a Login Authentication System.",
+    tag: "Blog",
+    date: "July 2025",
+  },
+];
 
 export default function BlogsPage() {
   return (
@@ -46,29 +55,23 @@ export default function BlogsPage() {
           <div className="mt-2 grid gap-6 md:grid-cols-2">
             {posts.map((post, i) => (
               <Reveal key={post.title} delay={i * 0.08}>
-                <article className="card card-hover group flex h-full flex-col">
-                  <div className="flex items-center justify-between">
-                    <span
-                      className={`inline-flex items-center rounded-full px-3 py-1 text-xs font-medium ${iconGradAt(
-                        i,
-                      )}`}
-                    >
-                      {post.tag}
-                    </span>
-                    <span className="text-xs uppercase tracking-widest text-muted">
-                      {post.date}
-                    </span>
-                  </div>
+                <article className="card card-hover group flex h-full flex-col text-left">
                   <h3 className="mt-4 font-heading text-xl font-semibold text-fg">
                     {post.title}
                   </h3>
-                  <p className="mt-2 flex-1 text-sm leading-relaxed text-muted">
-                    {post.excerpt}
-                  </p>
-                  <span className="mt-5 inline-flex items-center gap-1 text-sm font-medium text-accent transition-colors group-hover:text-accent-4">
-                    Read more
+                                    <div className="mt-2 flex-1 text-sm leading-relaxed text-muted">
+                    <p className="mb-2">{post.excerpt}</p>
+                    <p className="mb-2">{post.body}</p>
+                  </div>
+                  <a
+                    href="https://medium.com/@aonontojahan/my-oib-sip-internship-experience-at-oasis-infobyte-37bd4006a6ae"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                    className="mt-5 inline-flex items-center justify-center rounded-full bg-[#1e293b] px-5 py-2.5 text-sm font-semibold text-white shadow-sm transition-colors duration-300 hover:text-[#2ee89e] shadow-sm"
+                  >
+                    Read More
                     <ArrowRight className="h-4 w-4" />
-                  </span>
+                  </a>
                 </article>
               </Reveal>
             ))}
@@ -92,7 +95,7 @@ export default function BlogsPage() {
               <div className="mt-8 flex flex-wrap justify-center gap-3">
                 <Link
                   href="/contact"
-                  className="inline-flex items-center gap-2 rounded-full bg-[#2ee89e] px-7 py-3.5 text-sm font-semibold text-gray-900 shadow-md transition hover:-translate-y-0.5 hover:shadow-lg"
+                  className="inline-flex items-center gap-2 rounded-full bg-[#2ee89e] px-7 py-3.5 text-sm font-semibold text-gray-900 shadow-md transition-all hover:bg-[#2ee89e] hover:text-white sm:inline-flex"
                 >
                   Get Started today
                   <ArrowRight className="h-4 w-4" />
