@@ -274,7 +274,7 @@ h6 {
   }
 }
 
-@keyframes ticker {
+@keyframes ticker_30s_linear_infinite {
   0% {
     transform: translateX(0);
   }

@@ -43,15 +43,6 @@ const approach = [
 /* ── Philosophy text ── */
 const philosophy = `I'm a Software Developer and Test Automation Engineer passionate about building reliable, scalable, and high-quality software solutions. I combine clean coding practices, modern development technologies, and smart test automation to deliver efficient applications and exceptional user experiences.`;
 
-/* ── Ticker items ── */
-const tickerItems = [
-  "Software Engineer",
-  "SDET",
-  "Test Automation & Quality Engineering",
-  "API & Integration Testing",
-  "Playwright · Postman",
-];
-
 /* ── Process steps with icons ── */
 const processSteps = [
   {
@@ -115,30 +106,30 @@ export default function HomePage() {
           className="pointer-events-none absolute bottom-0 right-0 h-[300px] w-[400px] rounded-full bg-[#2ee89e]/8 blur-[100px]"
         />
 
-        <div className="container-page relative grid min-h-[320px] items-center gap-6 pb-8 pt-8 sm:min-h-[360px] lg:grid-cols-[1.3fr_0.7fr] lg:gap-6 lg:pb-12 lg:pt-10">
+        <div className="container-page relative grid min-h-[200px] items-center gap-4 pb-4 pt-4 sm:min-h-[240px] lg:grid-cols-[1.3fr_0.7fr] lg:gap-4 lg:pb-6 lg:pt-6">
           {/* ── Left: Hero text + buttons ── */}
           <div className="relative z-10 lg:pl-12">
             <Reveal delay={0.05}>
-              <h1 className="mt-6 font-heading text-[1.6rem] font-bold leading-[1.2] text-white sm:text-3xl lg:text-4xl">
+              <h1 className="mt-4 font-heading text-[1.6rem] font-bold leading-[1.2] text-white sm:text-3xl lg:text-4xl">
                 Hi, I&apos;m{" "}
                 <span className="text-white">{profile.name}</span>
               </h1>
             </Reveal>
 
             <Reveal delay={0.08}>
-              <p className="mt-1 font-heading text-2xl font-bold leading-tight text-[#2ee89e] sm:text-3xl lg:text-[2.25rem]">
+              <p className="mt-0 font-heading text-2xl font-bold leading-tight text-[#2ee89e] sm:text-3xl lg:text-[2.25rem]">
                 {profile.title}
               </p>
             </Reveal>
 
             <Reveal delay={0.12}>
-              <p className="mt-5 max-w-3xl text-base leading-relaxed text-white/80 sm:text-[17px]">
+              <p className="mt-2 max-w-3xl text-base leading-relaxed text-white/80 sm:text-[17px]">
                 {profile.tagline}
               </p>
             </Reveal>
 
             <Reveal delay={0.16}>
-              <div className="mt-8 flex flex-wrap items-center gap-4">
+              <div className="mt-4 flex flex-wrap items-center gap-4">
                 <Link
                   href="/projects"
                   className="inline-flex items-center gap-2 rounded-full bg-[#2ee89e] px-8 py-3.5 text-[15px] font-semibold text-gray-900 shadow-[0_12px_28px_-8px_rgba(46,232,158,0.5)] transition-all hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-8px_rgba(46,232,158,0.6)]"
@@ -162,7 +153,7 @@ export default function HomePage() {
             delay={0.08}
             className="relative flex items-end justify-center self-end"
           >
-            <div className="relative w-[280px] sm:w-[320px] lg:w-[480px]">
+            <div className="relative w-[240px] sm:w-[280px] lg:w-[400px]">
               {/* Decorative ring behind the portrait */}
               <div
                 aria-hidden="true"
@@ -200,33 +191,7 @@ export default function HomePage() {
       </section>
 
       {/* ═══════════════════════════════════════
-          TICKER — Moving skills/roles
-          ═══════════════════════════════════════ */}
-      <div className="bg-white overflow-hidden py-4">
-        <div className="flex animate-[ticker_30s_linear_infinite] whitespace-nowrap will-change-transform">
-          {tickerItems.flatMap((item, i) => (
-            <span
-              key={i}
-              className="inline-flex items-center gap-4 px-8 text-sm font-medium text-gray-600"
-            >
-              {item}
-              <span className="text-[#2ee89e]" aria-hidden="true">◆</span>
-            </span>
-          ))}
-          {tickerItems.flatMap((item, i) => (
-            <span
-              key={i + tickerItems.length}
-              className="inline-flex items-center gap-4 px-8 text-sm font-medium text-gray-600"
-            >
-              {item}
-              <span className="text-[#2ee89e]" aria-hidden="true">◆</span>
-            </span>
-          ))}
-        </div>
-      </div>
-
-      {/* ═══════════════════════════════════════
-          DIVIDER — White gap
+          WHITE SPACE DIVIDER
           ═══════════════════════════════════════ */}
       <div className="h-8 bg-white" />
 
