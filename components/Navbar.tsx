@@ -75,7 +75,7 @@ export default function Navbar() {
 
           <Link
             href="/contact"
-            className="ml-6 hidden rounded-full bg-black px-7 py-2.5 text-[16px] font-semibold text-white transition-colors duration-300 hover:bg-[#2ee89e] sm:inline-flex"
+            className="ml-6 rounded-full bg-black px-7 py-2.5 text-[16px] font-semibold text-white transition-colors duration-300 hover:bg-[#2ee89e] inline-flex"
           >
             Contact Me
           </Link>
