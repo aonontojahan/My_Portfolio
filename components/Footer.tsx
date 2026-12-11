@@ -3,7 +3,10 @@ import { ChevronRight, Download, Mail, MapPin } from "lucide-react";
 import BrandLogo from "@/components/BrandLogo";
 import { profile, navLinks, socials } from "@/data/content";
 
-const quickLinks = navLinks.slice(1, 6).map((link) => ({
+const quickLinks = navLinks
+      .slice(1, 4)
+      .concat(navLinks.slice(5))
+      .map((link) => ({
   label: link.label,
   href: link.href,
 }));
@@ -54,7 +57,7 @@ const socialIcons: Record<string, React.ReactNode> = {
   ),
 };
 
-const footerSocials = socials.slice(0, 6).map((s) => ({
+const footerSocials = socials.slice(0, 8).map((s) => ({
   name: s.platform,
   href: s.url,
   icon: socialIcons[s.platform] || socialIcons.GitHub,
