@@ -24,8 +24,10 @@ export interface Experience {
 
 export interface Project {
   name: string;
+  problem: string;
   summary: string;
   detail: string;
+  quality: string;
   tech: string[];
   github: string;
 }
@@ -68,9 +70,9 @@ export interface Education {
 
 export const profile = {
   name: "Aononto Jahan",
-  title: "A Software Developer & SDET",
+  title: "Software Developer & SDET",
   tagline:
-    "Computer Science & Engineering graduate and Software Developer & SDET focused on developing reliable solutions, automating testing workflows, and delivering high-quality software.",
+    "I build reliable web applications and APIs — then test them like they matter. As a Computer Science & Engineering graduate and Software Developer & SDET, I combine clean code, scalable backend systems, and automated testing to ship software with confidence.",
   location: "Uttara, Dhaka, Bangladesh",
   email: "aonontojahan@gmail.com",
   whatsapp: "+8801723740704",
@@ -78,8 +80,8 @@ export const profile = {
   cv: "/assets/Aononto Jahan's CV.pdf",
   photo: "/assets/aonontojahan.png",
   summary: [
-    "Computer Science and Engineering graduate from IUBAT specializing in Software Engineering and SDET, with hands-on experience in web development and test automation.",
-    "Skilled in JavaScript, TypeScript, React, Python, FastAPI, and PostgreSQL, along with Playwright, Postman, Mocha, and Chai for functional, integration, regression, and API testing.",
+    "Computer Science & Engineering graduate and Software Developer & SDET with hands-on experience building web applications, REST APIs, and database-driven systems — and validating them through API, functional, regression, and automated end-to-end testing.",
+    "Skilled in JavaScript, TypeScript, React, Next.js, Python, FastAPI, and PostgreSQL, along with Playwright, Cypress, Postman, Newman, Mocha, Chai, and Jira for functional, integration, regression, API, and end-to-end testing. I use GitHub Actions to keep CI checks consistent on every release.",
     "Comfortable using AI coding agents (e.g., Claude Code) for development and research, and currently expanding into Docker, Linux, CI/CD, and DevOps. Strong interest in AI-driven test automation, RAG systems, and LLM workflows.",
   ],
   highlights: [
@@ -111,10 +113,14 @@ export const experience: Experience[] = [
 export const projects: Project[] = [
   {
     name: "SDET Journey — Test Automation Portfolio",
+    problem:
+      "dMoney needed repeatable QA coverage across roles, APIs, and critical user flows — not one-off manual checks.",
     summary:
       "End-to-end QA portfolio for dMoney with acceptance criteria, defect reports, and automated API, integration, and E2E tests.",
     detail:
       "Authored acceptance criteria and defect reports, automated a 30-request Postman suite (100 assertions, 100% pass) across 5 roles, wrote 32 Mocha + Chai integration tests, and developed Playwright (TypeScript) E2E tests using the Page Object Model.",
+    quality:
+      "100% pass on the 30-request Postman suite (100 assertions), 32 Mocha + Chai integration tests, and Playwright E2E tests built on the Page Object Model.",
     tech: [
       "Postman",
       "Newman",
@@ -130,10 +136,14 @@ export const projects: Project[] = [
   },
   {
     name: "Secure Second Hand Marketplace for Electronics",
+    problem:
+      "Buying and selling second-hand electronics online needs trust between strangers — especially at the payment step.",
     summary:
       "Real-time electronics marketplace with WebSockets negotiation and an escrow-based payment system.",
     detail:
       "Developed a second-hand electronics marketplace where buyers and sellers negotiate in real time over WebSockets, backed by an escrow-based payment system that holds funds until both parties confirm the transaction — ensuring secure, trustworthy exchanges between strangers.",
+    quality:
+      "Funds stay in escrow until both parties confirm, so the riskiest step — payment between strangers — is validated before release.",
     tech: [
       "Python",
       "FastAPI",
@@ -146,10 +156,14 @@ export const projects: Project[] = [
   },
   {
     name: "School Management System (SMS)",
+    problem:
+      "Schools need one system for admins, teachers, students, and guardians — without permission leaks between roles.",
     summary:
       "Role-based school management system for Admins, Teachers, Students, and Guardians with JWT auth and server-side RBAC.",
     detail:
       "Built a role-based school management system covering student records, classes, attendance, exams/results, fees, and reports — with JWT access/refresh authentication and server-side role-based access control enforcing permissions at the API layer.",
+    quality:
+      "Server-side RBAC enforces permissions at the API layer, with JWT access/refresh authentication protecting every role's workflows.",
     tech: [
       "React 19",
       "TypeScript",
@@ -204,14 +218,17 @@ export const skillGroups: SkillGroup[] = [
     icon: "flask",
     items: [
       "Playwright",
+      "Cypress",
       "Postman",
       "Newman",
       "Mocha",
       "Chai",
+      "Jira",
       "Functional",
       "Integration",
       "Regression",
       "API Testing",
+      "End-to-End Testing",
     ],
   },
   {
@@ -220,6 +237,7 @@ export const skillGroups: SkillGroup[] = [
     items: [
       "Git",
       "GitHub",
+      "GitHub Actions",
       "VS Code",
       "Linux",
       "Docker",
@@ -306,11 +324,11 @@ export const services: Service[] = [
     cta: "Build My App",
   },
   {
-    tag: "SVC-06",
+    tag: "SVC-04",
     title: "Test Automation",
     icon: "flask",
     description:
-      "Automate API and end-to-end testing to reduce repetitive work, improve efficiency, and ensure consistent quality.",
+      "Automate API and end-to-end testing to catch regressions before your users do — and make every release safer.",
     includes: [
       "Test strategy & planning",
       "API test automation",
@@ -328,27 +346,6 @@ export const services: Service[] = [
   },
   {
     tag: "SVC-05",
-    title: "Social Media Creation & Management",
-    icon: "sparkles",
-    description:
-      "Grow your brand presence with engaging content and consistent social media management.",
-    includes: [
-      "Content strategy",
-      "Post design & scheduling",
-      "Audience growth",
-      "Engagement & community",
-      "Analytics & reporting",
-      "Platform optimization",
-      "Brand consistency",
-      "Trend research",
-    ],
-    price: "$80",
-    bestFor:
-      "Brands and creators who want a consistent, engaging social presence.",
-    cta: "Grow My Brand",
-  },
-  {
-    tag: "SVC-04",
     title: "Technical Consulting",
     icon: "briefcase",
     description:
@@ -367,6 +364,27 @@ export const services: Service[] = [
     bestFor:
       "Teams validating an idea or planning a new system before building.",
     cta: "Book a Session",
+  },
+  {
+    tag: "SVC-06",
+    title: "Launch Content & Social Media Support",
+    icon: "sparkles",
+    description:
+      "Turn your product work into clear launch content: feature announcements, demo posts, portfolio updates, and consistent social content that supports your brand without distracting from the product.",
+    includes: [
+      "Launch content planning",
+      "Feature & demo post creation",
+      "Portfolio & project updates",
+      "Consistent posting schedule",
+      "Profile & bio polish",
+      "Brand consistency",
+      "Technical content ideas",
+      "Basic performance review",
+    ],
+    price: "$80",
+    bestFor:
+      "Founders, developers, and small teams launching a product, portfolio, or technical service.",
+    cta: "Launch With Content",
   },
 ];
 

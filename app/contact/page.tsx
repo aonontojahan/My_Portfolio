@@ -14,9 +14,9 @@ export default function ContactPage() {
           Let&apos;s start a project together
         </h1>
         <p className="mx-auto max-w-2xl text-base text-[#64748b] leading-relaxed">
-          You&apos;re just one click away from improving your Website rankings,
-          increasing sales and growing your brand&apos;s market share against
-          competitors.
+          Have a web application to build, an API to strengthen, or a release
+          that needs serious testing? Tell me what you&apos;re working on, and
+          I&apos;ll help you plan the next step.
         </p>
       </div>
 
@@ -64,9 +64,14 @@ export default function ContactPage() {
           {/* Right Column - Contact Form */}
           <div className="lg:w-2/3 bg-white p-8 lg:p-12 flex flex-col">
             <Reveal delay={0.08}>
-              <h2 className="font-heading text-2xl font-bold text-[#10b981] mb-8">
+              <h2 className="font-heading text-2xl font-bold text-[#10b981] mb-3">
                 Send Me a Message
               </h2>
+              <p className="mb-8 text-sm leading-relaxed text-[#64748b]">
+                Share your project goal, timeline, and any useful links. For
+                testing work, you can also mention your current stack, test
+                coverage, or the workflows that worry you most.
+              </p>
 
               <form
                 onSubmit={(e) => {

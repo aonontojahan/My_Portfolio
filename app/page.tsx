@@ -16,32 +16,32 @@ import { profile, projects } from "@/data/content";
 const approach = [
   {
     title: "Clean Code",
-    text: "Maintainable and scalable solutions.",
+    text: "Maintainable, readable, and scalable solutions.",
   },
   {
     title: "Smart Development",
-    text: "Turning ideas into applications.",
+    text: "Turning ideas into working applications.",
   },
   {
     title: "Test Automation",
-    text: "Automating tests for reliability.",
+    text: "Catching regressions before your users do.",
   },
   {
     title: "Quality Assurance",
-    text: "Delivering bug-free software.",
+    text: "Validating critical workflows end to end.",
   },
   {
     title: "Reliable Engineering",
-    text: "Building stable applications.",
+    text: "Stable systems built for real-world use.",
   },
   {
     title: "Continuous Growth",
-    text: "Learning and improving every day.",
+    text: "Learning, testing, and improving every day.",
   },
 ];
 
 /* ── Philosophy text ── */
-const philosophy = `I'm a Software Developer and Test Automation Engineer passionate about building reliable, scalable, and high-quality software solutions. I combine clean coding practices, modern development technologies, and smart test automation to deliver efficient applications and exceptional user experiences.`;
+const philosophy = `I'm a Software Developer and Test Automation Engineer who builds reliable, scalable software and verifies it through systematic testing. I combine clean coding practices, modern development technologies, and smart automation to deliver applications that are easier to maintain, safer to release, and dependable for users.`;
 
 /* ── Process steps with icons ── */
 const processSteps = [
@@ -128,13 +128,19 @@ export default function HomePage() {
               </p>
             </Reveal>
 
+            <Reveal delay={0.14}>
+              <p className="mt-3 text-sm font-medium tracking-wide text-[#2ee89e]">
+                React &amp; Next.js frontends · FastAPI &amp; PostgreSQL backends · Playwright &amp; Postman test automation
+              </p>
+            </Reveal>
+
             <Reveal delay={0.16}>
               <div className="mt-4 flex flex-wrap items-center gap-4">
                 <Link
                   href="/projects"
                   className="inline-flex items-center gap-2 rounded-full bg-[#2ee89e] px-8 py-3.5 text-[15px] font-semibold text-gray-900 shadow-[0_12px_28px_-8px_rgba(46,232,158,0.5)] transition-all hover:-translate-y-0.5 hover:shadow-[0_16px_36px_-8px_rgba(46,232,158,0.6)]"
                 >
-                  Explore Projects
+                  View My Projects
                   <ArrowRight className="h-4 w-4" />
                 </Link>
                 <Link
@@ -142,7 +148,7 @@ export default function HomePage() {
                   className="inline-flex items-center gap-2 rounded-full border-2 border-white/30 px-7 py-3 text-[15px] font-semibold text-white transition-all hover:border-[#2ee89e] hover:text-[#2ee89e]"
                 >
                   <MessageCircle className="h-4 w-4" />
-                  Let&apos;s Connect
+                  Let&apos;s Build &amp; Test Yours
                 </Link>
               </div>
             </Reveal>
@@ -305,7 +311,7 @@ export default function HomePage() {
                 FAQ
               </h2>
               <p className="mx-auto mt-3 max-w-xl text-[15px] font-medium text-gray-700">
-                Few questions client normally ask me
+                Questions clients often ask me
               </p>
             </div>
           </Reveal>
@@ -323,11 +329,11 @@ export default function HomePage() {
             </div>
 
             {[
-              { q: "What types of software projects do you work on?", a: "I work on web applications, backend systems, REST APIs, and other software solutions. My focus is on building functional, scalable, and maintainable applications that solve real-world problems." },
+              { q: "What types of software projects do you work on?", a: "I build web applications, backend systems, REST APIs, and database-driven products. My projects include an SDET test automation portfolio for dMoney, a secure second-hand electronics marketplace with escrow payments, and a role-based school management system." },
               { q: "Do you provide test automation services?", a: "Yes. I develop automated test scripts for APIs and application workflows to reduce repetitive testing, improve efficiency, and ensure consistent software behavior." },
               { q: "Why is software testing important?", a: "Software testing helps identify defects, prevent unexpected failures, and ensure applications work as intended. It improves reliability, usability, and overall software quality." },
-              { q: "What types of testing do you perform?", a: "I work with functional testing, API testing, integration testing, and automation testing to validate application functionality and identify potential issues." },
-              { q: "Which technologies and tools do you work with?", a: "I work with JavaScript, Node.js, Express.js, REST APIs, Postman, Mocha, Chai, Git, GitHub, and other tools used in software development and test automation." },
+              { q: "What types of testing do you perform?", a: "I perform functional, integration, regression, API, and end-to-end testing. I validate critical user workflows, check API responses and error handling, document defects clearly, and automate repeatable test cases so releases stay consistent." },
+              { q: "Which technologies and tools do you work with?", a: "I work across the full stack and the quality pipeline. Frontend: JavaScript, TypeScript, React, Next.js, and Tailwind CSS. Backend: Python, FastAPI, REST APIs, SQLAlchemy, and PostgreSQL. Testing: Playwright, Cypress, Postman, Newman, Mocha, Chai, and Jira. I also use Git, GitHub, and GitHub Actions for version control and CI workflows." },
               { q: "How often will we communicate during a project?", a: "I maintain clear and consistent communication throughout the project. I'll provide progress updates, discuss important decisions, and keep you informed about development, testing, and delivery." },
             ].map((item) => (
               <details

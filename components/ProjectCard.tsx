@@ -19,14 +19,25 @@ export default function ProjectCard({
           {project.name}
         </h3>
 
-        {/* What I Do */}
-        <div className="mt-4 min-h-[7rem]">
+        {/* Problem */}
+        <div className="mt-4">
           <div className="flex items-center gap-1.5">
             <Check className="h-4 w-4 text-[#2ee89e]" />
-            <h4 className="font-heading text-sm font-bold text-fg">What I Do:</h4>
+            <h4 className="font-heading text-sm font-bold text-fg">Problem:</h4>
           </div>
           <p className="mt-1.5 text-sm leading-relaxed text-muted">
-            {project.summary}
+            {project.problem}
+          </p>
+        </div>
+
+        {/* Built */}
+        <div className="mt-4">
+          <div className="flex items-center gap-1.5">
+            <Check className="h-4 w-4 text-[#2ee89e]" />
+            <h4 className="font-heading text-sm font-bold text-fg">Built:</h4>
+          </div>
+          <p className="mt-1.5 text-sm leading-relaxed text-muted">
+            {project.detail}
           </p>
         </div>
 
@@ -44,6 +55,17 @@ export default function ProjectCard({
               {item}
             </span>
           ))}
+        </div>
+
+        {/* Quality angle */}
+        <div className="mt-4">
+          <div className="flex items-center gap-1.5">
+            <Check className="h-4 w-4 text-[#2ee89e]" />
+            <h4 className="font-heading text-sm font-bold text-fg">Quality angle:</h4>
+          </div>
+          <p className="mt-1.5 text-sm leading-relaxed text-muted">
+            {project.quality}
+          </p>
         </div>
 
         {/* Spacer so the CTA button sits at the same spot on every card */}

@@ -7,24 +7,29 @@ import Reveal from "@/components/Reveal";
 export const metadata: Metadata = {
   title: "Blogs",
   description:
-    "Articles and notes by Aononto Jahan on software engineering, test automation, and AI-driven workflows.",
+    "Notes from my journey as a developer and SDET — project lessons, testing ideas, internship experiences, and practical things I learn while building software.",
 };
 
 interface Post {
   title: string;
   excerpt: string;
-  tag: string;
+  tags: string[];
   date: string;
   body: string;
+}
+
+function readTime(post: Post) {
+  const words = `${post.excerpt} ${post.body}`.split(/\s+/).filter(Boolean).length;
+  return `${Math.max(1, Math.ceil(words / 200))} min read`;
 }
 
 const posts: Post[] = [
   {
     title: "My OIB-SIP Internship Experience at Oasis Infobyte",
     excerpt:
-      "Learning software development is not only about understanding programming concepts; it is also about applying those concepts to practical problems. Building projects helps transform theoretical knowledge into working applications while developing problem-solving skills, attention to detail, and a better understanding of software design.",
+      "From a calculator and tribute page to a to-do app and login system, here's how small projects strengthened my web development foundation.",
     body: "As a Computer Science and Engineering graduate, I am continuously looking for opportunities to strengthen my technical foundation and gain practical experience. I had the opportunity to participate in the Oasis Infobyte Summer Internship Program (OIB-SIP) in the Web Development and Designing track. As part of Level 2, I worked on four projects: a Calculator, a Tribute Page, a To-Do Web App, and a Login Authentication System.",
-    tag: "Blog",
+    tags: ["Web Development", "Internship", "JavaScript", "Projects"],
     date: "July 2025",
   },
 ];
@@ -52,13 +57,33 @@ export default function BlogsPage() {
 
       <section className="pt-4 pb-12 sm:pt-6 sm:pb-16">
         <div className="container-page">
-          <div className="mt-2 grid gap-6 md:grid-cols-2">
+          <Reveal>
+            <p className="mx-auto max-w-3xl text-center text-base leading-relaxed text-muted">
+              Notes from my journey as a developer and SDET — project lessons,
+              testing ideas, internship experiences, and practical things I
+              learn while building software.
+            </p>
+          </Reveal>
+          <div className="mt-8 grid gap-6 md:grid-cols-2">
             {posts.map((post, i) => (
               <Reveal key={post.title} delay={i * 0.08}>
                 <article className="card card-hover group flex h-full flex-col text-left">
                   <h3 className="mt-4 font-heading text-xl font-semibold text-fg">
                     {post.title}
                   </h3>
+                  <p className="mt-2 text-xs font-medium uppercase tracking-wide text-muted">
+                    {post.date} · {readTime(post)}
+                  </p>
+                  <div className="mt-3 flex flex-wrap gap-2">
+                    {post.tags.map((tag) => (
+                      <span
+                        key={tag}
+                        className="inline-flex items-center rounded-full border border-gray-200 bg-white px-3 py-1 text-xs font-medium text-black"
+                      >
+                        {tag}
+                      </span>
+                    ))}
+                  </div>
                                     <div className="mt-2 flex-1 text-sm leading-relaxed text-muted">
                     <p className="mb-2">{post.excerpt}</p>
                     <p className="mb-2">{post.body}</p>

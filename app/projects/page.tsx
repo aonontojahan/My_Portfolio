@@ -8,7 +8,7 @@ import { projects } from "@/data/content";
 export const metadata: Metadata = {
   title: "Projects",
   description:
-    "Projects and experience by Aononto Jahan — test automation, full stack web apps, and secure systems.",
+    "Projects by Aononto Jahan — web apps, APIs, and test automation work, each with the problem, what was built, the stack, and the quality angle.",
 };
 
 export default function ProjectsPage() {

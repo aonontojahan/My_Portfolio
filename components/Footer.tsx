@@ -81,8 +81,8 @@ export default function Footer() {
               AONONTO JAHAN
             </span>
             <p className="mt-4 max-w-xs text-sm leading-relaxed text-[#8b9bb4]">
-              {profile.title} based in {profile.location}.
-              Building reliable, scalable software with clean code and quality-driven engineering.
+              {profile.title} based in {profile.location}. Build it. Test
+              it. Ship it with confidence.
             </p>
             <div className="mt-6 flex flex-wrap items-center gap-2.5">
               {footerSocials.map((s) => (

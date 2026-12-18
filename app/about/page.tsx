@@ -30,6 +30,8 @@ const toolCategories: {
     title: "Programming Languages",
     gradient: "linear-gradient(135deg, #3b82f6, #4f46e5)",
     items: [
+      { name: "JavaScript", color: "#b8930b" },
+      { name: "TypeScript", color: "#3178c6" },
       { name: "Python", color: "#3776ab" },
       { name: "C", color: "#00599c" },
       { name: "C++", color: "#00599c" },
@@ -44,6 +46,7 @@ const toolCategories: {
       { name: "HTML", color: "#e34c26" },
       { name: "CSS", color: "#1572b6" },
       { name: "JavaScript", color: "#b8930b" },
+      { name: "TypeScript", color: "#3178c6" },
       { name: "React", color: "#0891b2" },
       { name: "Next.js", color: "#111827" },
       { name: "Tailwind", color: "#06b6d4" },
@@ -139,10 +142,13 @@ export default function AboutPage() {
               <Reveal>
                 <div className="space-y-5 text-muted leading-relaxed">
                   <p className="text-lg">
-                    I help businesses build reliable web applications, develop scalable APIs, and deliver high-quality digital products through software development and quality engineering. As a Software Developer & SDET Engineer, I specialize in building responsive web applications, backend APIs, database-driven systems, and automated testing solutions. My technical toolkit includes JavaScript, TypeScript, React, Python, FastAPI, PostgreSQL, Playwright, and Postman.
+                    I help businesses build reliable web applications, develop scalable APIs, and deliver high-quality digital products through software development and quality engineering.
                   </p>
                   <p className="text-lg">
-                    As {profile.title}, I focus on writing maintainable code, validating application functionality, identifying defects, and improving software reliability through effective testing and automation.
+                    As a Software Developer &amp; SDET, I specialize in responsive web applications, backend APIs, database-driven systems, and automated testing solutions. My toolkit includes JavaScript, TypeScript, React, Python, FastAPI, PostgreSQL, Playwright, and Postman.
+                  </p>
+                  <p className="text-lg">
+                    I focus on maintainable code, clear test coverage, early defect detection, and dependable releases — so the software I build is not only functional, but trustworthy in real-world use.
                   </p>
                 </div>
               </Reveal>
@@ -158,11 +164,11 @@ export default function AboutPage() {
                   <div className="space-y-8">
                     <div>
                       <p className="font-heading text-xl font-semibold text-fg">
-                        01. Software Development
+                        01. Product Development
                       </p>
                       <p className="mt-1 text-lg leading-relaxed">
-                        Building reliable, maintainable software solutions with
-                        clean code, efficient architecture, and modern
+                        Building reliable, maintainable software with clean
+                        architecture, efficient problem-solving, and modern
                         development practices.
                       </p>
                       <p className="mt-2 text-base text-[#10b981] font-medium">
@@ -172,15 +178,16 @@ export default function AboutPage() {
                     </div>
                     <div>
                       <p className="font-heading text-xl font-semibold text-fg">
-                        02. Web Development
+                        02. Full-Stack Web Development
                       </p>
                       <p className="mt-1 text-lg leading-relaxed">
-                        Developing responsive, user-friendly web applications
-                        with modern frontend technologies and scalable backend
-                        systems.
+                        Developing responsive web applications with modern
+                        frontends, scalable APIs, authentication, and
+                        database-driven features.
                       </p>
                       <p className="mt-2 text-base text-[#10b981] font-medium">
-                        React • FastAPI • REST APIs • PostgreSQL • SQLAlchemy
+                        React • Next.js • FastAPI • REST APIs • PostgreSQL •
+                        SQLAlchemy
                       </p>
                     </div>
                     <div>
@@ -188,13 +195,13 @@ export default function AboutPage() {
                         03. Software Testing & QA
                       </p>
                       <p className="mt-1 text-lg leading-relaxed">
-                        Ensuring software quality through systematic testing,
-                        test case design, functional validation, and defect
-                        identification.
+                        Ensuring software quality through test planning,
+                        functional validation, API checks, regression coverage,
+                        and clear defect reporting.
                       </p>
                       <p className="mt-2 text-base text-[#10b981] font-medium">
                         Manual Testing • Functional Testing • Integration
-                        Testing • Regression Testing • API Testing
+                        Testing • Regression Testing • API Testing • Jira
                       </p>
                     </div>
                     <div>
@@ -202,13 +209,13 @@ export default function AboutPage() {
                         04. Test Automation Engineering
                       </p>
                       <p className="mt-1 text-lg leading-relaxed">
-                        Designing and implementing automated tests to validate
-                        application functionality, improve test coverage, and
-                        ensure reliable software releases.
+                        Designing automated API and end-to-end tests that
+                        improve coverage, reduce repetitive checks, and make
+                        every release safer.
                       </p>
                       <p className="mt-2 text-base text-[#10b981] font-medium">
-                        Playwright • Mocha • Chai • API Automation • End-to-End
-                        Testing
+                        Playwright • Cypress • Postman • Newman • Mocha • Chai •
+                        CI Integration
                       </p>
                     </div>
                   </div>
@@ -257,9 +264,8 @@ export default function AboutPage() {
                 Tools & Technologies
               </h2>
               <p className="text-muted">
-                The tools and technologies I use to build reliable analytics,
-                optimize marketing performance, and turn data into actionable
-                insights.
+                The technologies I use to design, build, test, and deliver
+                reliable web applications and APIs.
               </p>
             </div>
           </Reveal>

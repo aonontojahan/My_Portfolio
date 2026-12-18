@@ -20,19 +20,25 @@ const poppins = Poppins({
 });
 
 export const metadata: Metadata = {
+  metadataBase: new URL("https://aonontojahan.vercel.app"),
   title: {
     default: `${profile.name} — ${profile.title}`,
     template: `%s — ${profile.name}`,
   },
-  description: profile.tagline,
+  description:
+    "Aononto Jahan is a Software Developer & SDET building reliable web apps and APIs with React, FastAPI, PostgreSQL, Playwright, and Postman test automation.",
   keywords: [
     "Aononto Jahan",
-    "Software Engineer",
+    "Software Developer",
     "SDET",
     "Full Stack Developer",
     "FastAPI",
     "React",
     "Next.js",
+    "TypeScript",
+    "PostgreSQL",
+    "Playwright",
+    "Postman",
     "Test Automation",
     "Dhaka",
   ],
@@ -43,7 +49,8 @@ export const metadata: Metadata = {
   },
   openGraph: {
     title: `${profile.name} — ${profile.title}`,
-    description: profile.tagline,
+    description:
+      "Build it. Test it. Ship it with confidence. Explore Aononto Jahan's web development, API, and test automation projects and services.",
     type: "website",
     images: [{ url: "/assets/aonontojahan.png" }],
   },

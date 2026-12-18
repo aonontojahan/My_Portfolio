@@ -8,7 +8,7 @@ import { services } from "@/data/content";
 export const metadata: Metadata = {
   title: "Services",
   description:
-    "Analytics, tracking & performance marketing services — reliable measurement to paid media tracking and optimization.",
+    "Web development, FastAPI backend, full-stack application, and test automation services by Aononto Jahan — reliable software, tested with confidence.",
 };
 
 export default function ServicesPage() {
